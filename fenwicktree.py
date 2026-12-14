@@ -1,6 +1,3 @@
-# https://github.com/ichikas/my-library
-
-
 class FenwickTree:
     def __init__(self, n):
         self.n = n
