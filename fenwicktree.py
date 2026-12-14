@@ -6,7 +6,8 @@ class FenwickTree:
     def add(self, p, x):
         p += 1
         a = self.a
-        while p <= self.n:
+        n = self.n
+        while p <= n:
             a[p] += x
             p += p & -p
 
